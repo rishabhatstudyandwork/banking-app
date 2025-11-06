@@ -1,0 +1,21 @@
+{
+  "name": "banking-app",
+  "version": "1.0.0",
+  "description": "Modern banking app with loan management and comparison features",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "server": "nodemon backend/server.js",
+    "client": "npm start --prefix frontend",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-client": "npm install --prefix frontend",
+    "install-server": "npm install --prefix backend"
+  },
+  "keywords": ["banking", "loans", "mern", "react"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
